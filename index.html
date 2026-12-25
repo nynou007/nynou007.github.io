@@ -4,57 +4,49 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nynou007 PS4 Host</title>
+<title>NYNOU007 PS4 HOST</title>
 <style>
 *{box-sizing:border-box}
 body{
- margin:0;
- background:#0b0a12;
- color:white;
- font-family:Arial,sans-serif;
- text-align:center;
+ margin:0;background:#080808;color:white;
+ font-family:Arial,sans-serif;text-align:center
 }
 header{
  padding:30px 15px;
- background:linear-gradient(135deg,#241334,#090912);
- border-bottom:2px solid #a65cff;
+ background:linear-gradient(135deg,#29200b,#101010,#050505);
+ border-bottom:2px solid #c49a36
 }
 .logo{
- color:#d6a3ff;
- font-size:35px;
- font-weight:bold;
- letter-spacing:3px;
+ font-size:40px;font-weight:900;
+ letter-spacing:4px;color:#eac45b;
+ text-shadow:0 0 18px #a77b20
 }
-h1{font-size:23px}
-p{color:#bdb0cc}
-main{padding:25px 16px}
+h1{font-size:25px;margin:15px 0 5px}
+p{color:#c1b58e}
+.tag{font-size:12px;letter-spacing:2px;color:#d0ad50}
+main{padding:25px 15px}
+h2{color:#e5bd55}
 .menu{
- display:grid;
- grid-template-columns:1fr 1fr;
- gap:13px;
- max-width:550px;
- margin:auto;
+ display:grid;grid-template-columns:1fr 1fr;
+ gap:13px;max-width:600px;margin:25px auto
 }
 .item{
- padding:24px 8px;
- background:#21172e;
- border:1px solid #9a50d8;
- border-radius:12px;
- color:white;
- font-size:16px;
- font-weight:bold;
+ background:linear-gradient(145deg,#28200f,#111);
+ border:1px solid #b28a2e;border-radius:13px;
+ padding:24px 8px;font-weight:bold;
+ color:#edca68;text-decoration:none;
+ transition:.2s
 }
-.item span{
- display:block;
- color:#cda3f2;
- font-size:12px;
- margin-top:9px;
+.item:active{background:#4a3711}
+.item small{display:block;margin-top:10px;color:#c6ad70}
+.panel{
+ max-width:600px;margin:20px auto;
+ padding:18px;background:#15130e;
+ border:1px solid #806322;border-radius:12px
 }
 footer{
- margin-top:45px;
- padding:20px;
- color:#ad91c7;
- font-size:13px;
+ margin-top:35px;padding:25px;
+ background:#100e09;color:#d4b45c;font-size:13px
 }
 </style>
 </head>
@@ -62,21 +54,38 @@ footer{
 <header>
  <div class="logo">NYNOU007</div>
  <h1>PLAYSTATION 4 HOST</h1>
- <p>Your Console • Your Host</p>
+ <p class="tag">YOUR CONSOLE • YOUR HOST</p>
 </header>
 <main>
  <h2>WELCOME TO NYNOU007</h2>
- <p>Choose your category</p>
+ <p>Personal PS4 Host</p>
  <div class="menu">
-  <div class="item">GoldHEN<span>PS4 payloads</span></div>
-  <div class="item">PAYLOADS<span>Payload library</span></div>
-  <div class="item">FIRMWARE<span>Compatibility</span></div>
-  <div class="item">TOOLS<span>Useful tools</span></div>
+  <a class="item" href="#goldhen">⚡ GOLDHEN<small>GoldHEN information</small></a>
+  <a class="item" href="#payloads">🎮 PAYLOADS<small>Payload library</small></a>
+  <a class="item" href="#firmware">💻 FIRMWARE<small>Compatibility guide</small></a>
+  <a class="item" href="#tools">🛠️ TOOLS<small>Useful resources</small></a>
  </div>
+ <section class="panel" id="goldhen">
+  <h2>GOLDHEN</h2>
+  <p>PS4 GoldHEN information and resources.</p>
+ </section>
+ <section class="panel" id="payloads">
+  <h2>PAYLOADS</h2>
+  <p>Your payload library.</p>
+ </section>
+ <section class="panel" id="firmware">
+  <h2>FIRMWARE</h2>
+  <p>PS4 firmware compatibility information.</p>
+ </section>
+ <section class="panel" id="tools">
+  <h2>TOOLS</h2>
+  <p>Useful PS4 resources.</p>
+ </section>
 </main>
 <footer>
- NYNOU007 HOST PS4<br>
- BY NYNOU007 • CONSTANTINE
+ <strong>NYNOU007 HOST</strong><br><br>
+ BY NYNOU007 • CONSTANTINE<br>
+ PREMIUM GAMING PROJECT
 </footer>
 </body>
 </html>
