@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nynou007 PS4 Host</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#0b0a12;
+ color:white;
+ font-family:Arial,sans-serif;
+ text-align:center;
+}
+header{
+ padding:30px 15px;
+ background:linear-gradient(135deg,#241334,#090912);
+ border-bottom:2px solid #a65cff;
+}
+.logo{
+ color:#d6a3ff;
+ font-size:35px;
+ font-weight:bold;
+ letter-spacing:3px;
+}
+h1{font-size:23px}
+p{color:#bdb0cc}
+main{padding:25px 16px}
+.menu{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:13px;
+ max-width:550px;
+ margin:auto;
+}
+.item{
+ padding:24px 8px;
+ background:#21172e;
+ border:1px solid #9a50d8;
+ border-radius:12px;
+ color:white;
+ font-size:16px;
+ font-weight:bold;
+}
+.item span{
+ display:block;
+ color:#cda3f2;
+ font-size:12px;
+ margin-top:9px;
+}
+footer{
+ margin-top:45px;
+ padding:20px;
+ color:#ad91c7;
+ font-size:13px;
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">NYNOU007</div>
+ <h1>PLAYSTATION 4 HOST</h1>
+ <p>Your Console • Your Host</p>
+</header>
+<main>
+ <h2>WELCOME TO NYNOU007</h2>
+ <p>Choose your category</p>
+ <div class="menu">
+  <div class="item">GoldHEN<span>PS4 payloads</span></div>
+  <div class="item">PAYLOADS<span>Payload library</span></div>
+  <div class="item">FIRMWARE<span>Compatibility</span></div>
+  <div class="item">TOOLS<span>Useful tools</span></div>
+ </div>
+</main>
+<footer>
+ NYNOU007 HOST PS4<br>
+ BY NYNOU007 • CONSTANTINE
+</footer>
+</body>
+</html>
