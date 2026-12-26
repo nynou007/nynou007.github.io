@@ -1,16 +1,18 @@
-NYNOU007 PS4 HOST — GOLD & BLACK EDITION (V2)
+NYNOU007 PS4 HOST - V3
+======================
 
-Cette version ajoute un menu GoldHEN, Payloads et Outils ainsi qu'un sélecteur
-de firmware et des messages d'état.
+Contenu :
+- index.html : interface responsive noir et or, logo CR7 stylisé, sélection firmware et liens d'information.
+- assets/ et payloads/ : dossiers réservés pour des ressources que tu ajouteras après vérification.
 
-MISE À JOUR GITHUB :
-1. Ouvre le dépôt nynou007.github.io.
-2. Ouvre index.html puis Edit (crayon).
-3. Remplace tout son contenu par celui du nouvel index.html, ou téléverse
-   le fichier et confirme le remplacement.
-4. Commit directement sur main, puis actualise le site.
+Installation manuelle :
+1. Garde une copie de ton ancienne V2.
+2. Décompresse cette archive.
+3. Dans ton dépôt GitHub Pages, remplace uniquement index.html par celui de cette archive.
+4. Ne supprime pas banner-nynou007.png ni les autres fichiers de ton dépôt.
+5. Commit sur la branche main puis actualise https://nynou007.github.io/
 
 IMPORTANT :
-Cette archive contient l'interface uniquement. Aucun exploit, GoldHEN ou payload
-binaire n'est inclus. La sélection du firmware n'exécute pas de jailbreak.
-Vérifie toujours la source et la compatibilité exacte de tout module ajouté.
+Cette V3 est une interface. Elle n'intègre aucun exploit, binaire GoldHEN ni payload exécutable.
+Les firmwares listés sont des choix d'interface et ne garantissent pas la compatibilité.
+GoldHEN v2.4b19.3 est présenté comme bêta; consulte les notes du développeur avant usage.

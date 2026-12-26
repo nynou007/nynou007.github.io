@@ -1,19 +1,88 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080808"><title>NYNOU007 • PS4 HOST</title>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090909">
+<title>NYNOU007 | PS4 HOST</title>
 <style>
-:root{--g:#d7ad52;--l:#f4d98b}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#38290e,#111 38%,#070707 78%);color:#f5f1e7;font:15px/1.5 Arial,sans-serif;min-height:100vh}header{text-align:center;padding:28px 14px 18px}.brand{display:inline-flex;align-items:center;gap:12px}.mark{width:55px;height:55px;border:2px solid var(--g);border-radius:14px;display:grid;place-items:center;color:var(--l);font-weight:900;font-size:20px;letter-spacing:-2px;transform:skew(-5deg);box-shadow:0 0 20px #d7ad5230}h1{font-size:clamp(25px,6vw,38px);letter-spacing:3px;margin:0;color:var(--l)}.sub{color:#aaa;letter-spacing:2px;font-size:11px}main{width:min(900px,92%);margin:auto}.panel{background:linear-gradient(145deg,#171717,#0d0d0d);border:1px solid #57431e;border-radius:17px;padding:19px;margin:14px 0;box-shadow:0 12px 35px #0008}h2{color:var(--l);font-size:17px;margin:0 0 12px}.hint{color:#aaa;font-size:13px}select,button{font:inherit;border-radius:10px;border:1px solid var(--g);padding:12px 13px;background:#090909;color:#fff}select{width:100%;margin:7px 0 12px}button{cursor:pointer;background:linear-gradient(135deg,#f1d58a,#b88a35);color:#17120a;font-weight:800;width:100%}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:11px}.tile{border:1px solid #4c3b1c;border-radius:12px;padding:14px;background:#0b0b0b}.tile strong{display:block;color:var(--l);margin-bottom:5px}.status{margin-top:11px;padding:11px;border-radius:10px;background:#211b10;color:#e7d4a8;font-size:13px}.actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:9px;margin-top:12px}.actions button{background:#171717;color:var(--l);border:1px solid #6a5123}.note{border-left:3px solid var(--g);padding:9px 12px;background:#17130b;color:#d9c99f;font-size:12px;margin-top:12px}footer{text-align:center;color:#777;font-size:12px;padding:25px 15px}
-</style></head><body>
-<header><div class="brand"><div class="mark">CR7</div><div><h1>NYNOU007</h1><div class="sub">PS4 HOST • GOLD EDITION</div></div></div></header>
+:root{--bg:#080808;--panel:#121212;--gold:#d8ad52;--gold2:#f3d58b;--muted:#a7a7a7;--line:#302719}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at top,#211a0d 0,#090909 46%,#050505 100%);color:#f5f1e8;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;min-height:100vh}
+main{width:min(760px,92%);margin:0 auto;padding:30px 0 44px}
+header{text-align:center;padding:14px 8px 24px}
+.logo{width:76px;height:76px;margin:0 auto 12px;border:1px solid var(--gold);border-radius:22px;display:grid;place-items:center;color:var(--gold2);font-weight:900;font-size:24px;letter-spacing:-2px;box-shadow:0 0 28px #d8ad5220}
+h1{margin:0;color:var(--gold2);font-size:clamp(28px,7vw,42px);letter-spacing:2px}
+.sub{margin:5px 0 0;color:var(--muted);letter-spacing:3px;font-size:12px}
+.card{background:linear-gradient(145deg,#171717,#0d0d0d);border:1px solid var(--line);border-radius:18px;padding:20px;margin:14px 0;box-shadow:0 12px 34px #0008}
+h2{margin:0 0 14px;color:var(--gold2);font-size:18px}
+label{display:block;color:#d7d0c2;margin:0 0 8px;font-size:14px}
+select{width:100%;padding:14px;border-radius:11px;background:#080808;color:#fff;border:1px solid #6e572d;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
+a.btn,button.btn{display:flex;align-items:center;justify-content:center;text-align:center;min-height:48px;padding:12px;border-radius:11px;border:1px solid #725a2d;background:#17130c;color:var(--gold2);font-weight:700;text-decoration:none;font-size:14px}
+a.btn.primary,button.btn.primary{background:linear-gradient(135deg,#f0d18a,#b8872f);color:#15110a;border:0}
+.status{padding:12px 14px;border-radius:10px;background:#0b0b0b;border:1px solid #292929;color:#d4d0c8;font-size:14px;margin-top:12px;min-height:48px}
+.small{color:var(--muted);font-size:12px}
+.note{border-left:3px solid var(--gold);padding:9px 12px;background:#17130c;color:#d9d1c2;font-size:13px;border-radius:0 8px 8px 0}
+footer{text-align:center;color:#777;font-size:12px;padding-top:18px}
+@media(max-width:430px){.grid{grid-template-columns:1fr}.card{padding:16px}}
+</style>
+</head>
+<body>
 <main>
-<section class="panel"><h2>🎮 Sélection du firmware</h2><label for="firmware" class="hint">Choisis la version système de ta PS4 :</label><select id="firmware"><option>14.02</option><option>13.00</option><option>12.50</option><option>11.00</option><option>10.01</option><option>9.00</option></select><div class="status" id="status">Firmware sélectionné : 14.02. Choisis une rubrique ci-dessous.</div></section>
-<section class="panel"><h2>⚡ Menu rapide</h2><div class="grid"><div class="tile"><strong>GoldHEN</strong><span class="hint">Module de lancement à configurer avec un payload compatible.</span></div><div class="tile"><strong>Payloads</strong><span class="hint">Espace réservé aux outils homebrew compatibles.</span></div><div class="tile"><strong>Firmware</strong><span class="hint">Sélectionne ta version avant de choisir un module.</span></div><div class="tile"><strong>Outils</strong><span class="hint">Raccourcis et informations du host.</span></div></div>
-<div class="actions"><button id="goldhen">GoldHEN</button><button id="payloads">Payloads</button><button id="tools">Outils</button></div><div id="details" class="status" aria-live="polite">Les boutons affichent les informations du module choisi. Aucun exploit ni payload n'est embarqué dans cette version.</div><div class="note">Important : le choix du firmware ne lance pas un jailbreak à lui seul. Les exploits et versions de GoldHEN ne sont pas interchangeables. N'ajoute que des fichiers provenant de sources fiables et explicitement compatibles avec ta version système.</div></section>
-<section class="panel"><h2>ℹ️ À propos</h2><p class="hint">NYNOU007 est une interface communautaire légère, pensée pour GitHub Pages. Cette édition fournit la navigation et la sélection du firmware ; les modules techniques seront ajoutés séparément après vérification de leur compatibilité.</p></section></main>
-<footer>NYNOU007 • Constantine • Gold & Black Edition<br>Interface communautaire non affiliée à Sony.</footer>
+<header>
+  <div class="logo" aria-label="NYNOU007">CR7</div>
+  <h1>NYNOU007</h1>
+  <p class="sub">PS4 HOST · GOLD & BLACK</p>
+</header>
+
+<section class="card">
+  <h2>🎮 Sélection du firmware</h2>
+  <label for="firmware">Choisis le firmware de ta PS4</label>
+  <select id="firmware">
+    <option value="">-- Choisir le firmware --</option>
+    <option>9.00</option><option>9.03</option><option>9.60</option>
+    <option>10.00</option><option>10.01</option><option>10.50</option>
+    <option>10.70</option><option>10.71</option><option>11.00</option>
+    <option>12.00</option><option>12.50</option><option>13.00</option>
+    <option>14.00</option><option>14.02</option>
+  </select>
+  <div class="status" id="status" role="status" aria-live="polite">Sélectionne ton firmware pour afficher les informations.</div>
+</section>
+
+<section class="card">
+  <h2>👑 GoldHEN</h2>
+  <p><strong style="color:var(--gold2)">GoldHEN v2.4b19.3</strong> <span class="small">· bêta</span></p>
+  <p class="small">Changement annoncé : correction d'un crash lors du chargement des plugins. Vérifie la compatibilité du host et du firmware avant toute utilisation.</p>
+  <div class="grid">
+    <a class="btn primary" href="https://ko-fi.com/s/bcb1752eb3" target="_blank" rel="noopener">Voir GoldHEN v2.4b19.3</a>
+    <a class="btn" href="https://github.com/GoldHEN/GoldHEN/releases" target="_blank" rel="noopener">Releases GoldHEN</a>
+  </div>
+</section>
+
+<section class="card">
+  <h2>🧰 Payloads & outils</h2>
+  <div class="grid">
+    <a class="btn" href="https://github.com/GoldHEN/GoldHEN" target="_blank" rel="noopener">Projet GoldHEN</a>
+    <a class="btn" href="https://github.com/" target="_blank" rel="noopener">Dépôts GitHub</a>
+  </div>
+  <p class="small">Ces liens ouvrent les pages des projets. Aucun exploit ni payload n'est embarqué ou exécuté par cette page V3.</p>
+</section>
+
+<section class="card">
+  <div class="note">Important : cette V3 est une interface de sélection et d'information. Elle ne lance pas encore le jailbreak et ne charge pas automatiquement GoldHEN. Les firmwares affichés ne constituent pas une garantie de compatibilité.</div>
+</section>
+
+<footer>NYNOU007 · Constantine · © 2026</footer>
+</main>
 <script>
-const fw=document.getElementById('firmware'),status=document.getElementById('status'),details=document.getElementById('details');function v(){return fw.value}
-fw.addEventListener('change',()=>{status.textContent='Firmware sélectionné : '+v()+'. Choisis une rubrique ci-dessous.';details.textContent='Version sélectionnée : '+v()+'. Vérifie la compatibilité du module avant toute utilisation.'});
-document.getElementById('goldhen').onclick=()=>details.textContent='GoldHEN — firmware '+v()+'. Lanceur non configuré : aucun payload GoldHEN n’est inclus dans cette archive.';
-document.getElementById('payloads').onclick=()=>details.textContent='Payloads — firmware '+v()+'. Le dossier payloads est prêt à recevoir des fichiers homebrew dont la compatibilité a été vérifiée.';
-document.getElementById('tools').onclick=()=>details.textContent='Outils — cette rubrique sera complétée dans une prochaine version de NYNOU007.';
-</script></body></html>
+const fw = document.getElementById('firmware');
+const status = document.getElementById('status');
+fw.addEventListener('change', () => {
+  status.textContent = fw.value
+    ? `Firmware ${fw.value} sélectionné. Vérifie qu'un host et un exploit explicitement compatibles avec cette version sont disponibles. Aucun chargement automatique n'est effectué.`
+    : 'Sélectionne ton firmware pour afficher les informations.';
+});
+</script>
+</body>
+</html>
