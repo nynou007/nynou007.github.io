@@ -1,207 +1,63 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#080808">
-<title>NYNOU007 PS4 HOST</title>
-
+<title>NYNOU007 • PS4 HOST</title>
 <style>
-* { box-sizing: border-box; }
-
-body {
-  margin: 0;
-  background: #080808;
-  color: #eee;
-  font-family: Arial, sans-serif;
-  text-align: center;
-}
-
-header { padding: 18px 12px; }
-
-.banner {
-  display: block;
-  width: 100%;
-  max-height: 230px;
-  object-fit: cover;
-}
-
-h1 {
-  color: #d6ad55;
-  letter-spacing: 3px;
-  margin-bottom: 5px;
-}
-
-.subtitle {
-  color: #aaa;
-  font-size: 13px;
-  letter-spacing: 2px;
-}
-
-.info {
-  color: #c9a653;
-  font-size: 13px;
-  margin: 12px;
-}
-
-.panel {
-  background: #151515;
-  border: 1px solid #292929;
-  border-radius: 12px;
-  padding: 18px;
-  margin: 14px auto;
-  width: 92%;
-  max-width: 620px;
-}
-
-h2 {
-  color: #d6ad55;
-  font-size: 19px;
-}
-
-button {
-  background: #202020;
-  color: #e3bd69;
-  border: 1px solid #80652f;
-  border-radius: 8px;
-  padding: 13px 17px;
-  margin: 5px;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-button:active { background: #3b3020; }
-
-.menu {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 10px;
-}
-
-.menu button { width: 100%; }
-
-.status {
-  color: #eee;
-  line-height: 1.6;
-  overflow-wrap: anywhere;
-}
-
-.small {
-  color: #888;
-  font-size: 12px;
-}
-
-footer {
-  color: #777;
-  padding: 25px 10px;
-  font-size: 12px;
-}
+:root{--gold:#d7ad52;--gold2:#f4d98b;--bg:#080808;--panel:#111;--muted:#aaa}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#3a2b0e 0,#111 35%,#070707 75%);color:#f5f1e7;font:16px/1.5 Arial,sans-serif;min-height:100vh}
+header{text-align:center;padding:34px 16px 22px}.brand{display:inline-flex;align-items:center;gap:13px}
+.mark{width:62px;height:62px;border:2px solid var(--gold);border-radius:16px;display:grid;place-items:center;color:var(--gold2);font-weight:900;font-size:22px;letter-spacing:-2px;transform:skew(-5deg);box-shadow:0 0 22px #d7ad5230}
+h1{font-size:clamp(27px,6vw,42px);letter-spacing:3px;margin:0;color:var(--gold2)}.sub{color:var(--muted);letter-spacing:2px;font-size:12px;margin-top:5px}
+main{width:min(920px,92%);margin:0 auto 50px}.panel{background:linear-gradient(145deg,#171717,#0d0d0d);border:1px solid #6f5727;border-radius:18px;padding:22px;margin:16px 0;box-shadow:0 12px 35px #0008}
+h2{color:var(--gold2);font-size:18px;margin:0 0 14px}.hint{color:var(--muted);font-size:13px}
+select,button{font:inherit;border-radius:10px;border:1px solid var(--gold);padding:12px 14px;background:#090909;color:#fff}
+select{width:100%;margin:7px 0 14px}button{cursor:pointer;background:linear-gradient(135deg,#f1d58a,#b88a35);color:#17120a;font-weight:800;width:100%;transition:.2s}
+button:hover{filter:brightness(1.08);transform:translateY(-1px)}button.secondary{background:#171717;color:var(--gold2);margin-top:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}.tile{border:1px solid #4c3b1c;border-radius:13px;padding:16px;background:#0b0b0b}.tile strong{display:block;color:var(--gold2);margin-bottom:5px}.status{margin-top:12px;padding:11px;border-radius:10px;background:#211b10;color:#e7d4a8;font-size:13px}
+footer{text-align:center;color:#777;font-size:12px;padding:0 15px 30px}
+a{color:var(--gold2)}.small{font-size:12px;color:#999}
 </style>
 </head>
-
 <body>
-
 <header>
-  <img class="banner"
-       src="banner-nynou007.png"
-       alt="NYNOU007 CR7 PS4 HOST"
-       onerror="this.style.display='none'">
-
-  <h1>NYNOU007</h1>
-  <div class="subtitle">PLAYSTATION 4 HOST</div>
-  <p class="info">YOUR CONSOLE • YOUR HOST</p>
-  <p class="info">@DreamGames25 • CONSTANTINE • SAINT-JEAN</p>
+  <div class="brand"><div class="mark">CR7</div><div><h1>NYNOU007</h1><div class="sub">PS4 HOST • GOLD EDITION</div></div></div>
 </header>
-
-<section class="panel">
-  <h2>FIRMWARE DETECTOR</h2>
-  <p id="fw-status" class="status">
-    Vérification du firmware...
-  </p>
-  <button onclick="detectFirmware()">DETECT FIRMWARE</button>
-
-  <p class="small">Sélection manuelle si nécessaire :</p>
-  <button onclick="selectFirmware('14.02')">PS4 14.02</button>
-  <button onclick="selectFirmware('14.04')">PS4 14.04</button>
-</section>
-
-<section class="panel">
-  <h2>NYNOU007 MENU</h2>
-  <div class="menu">
-    <button onclick="showSection('goldhen')">GOLDHEN</button>
-    <button onclick="showSection('payloads')">PAYLOADS</button>
-    <button onclick="showSection('firmware')">FIRMWARE</button>
-    <button onclick="showSection('tools')">TOOLS</button>
-  </div>
-</section>
-
-<section class="panel" id="content">
-  <h2>WELCOME TO NYNOU007 HOST</h2>
-  <p class="status">
-    Choisis une rubrique pour afficher ses informations.
-  </p>
-</section>
-
-<footer>
-  NYNOU007 HOST • MADE WITH PASSION<br>
-  CONSTANTINE — ALGERIA
-</footer>
-
+<main>
+  <section class="panel">
+    <h2>Choisir le firmware</h2>
+    <label for="firmware" class="hint">Sélectionne la version de ta PS4 :</label>
+    <select id="firmware">
+      <option value="14.02">Firmware 14.02</option>
+      <option value="13.00">Firmware 13.00</option><option value="12.50">Firmware 12.50</option>
+      <option value="11.00">Firmware 11.00</option><option value="10.01">Firmware 10.01</option>
+      <option value="9.00">Firmware 9.00</option>
+    </select>
+    <button id="launch">Ouvrir les outils compatibles</button>
+    <div id="status" class="status" role="status">Prêt. Choisis ton firmware pour afficher les outils disponibles.</div>
+  </section>
+  <section class="panel">
+    <h2>Menu principal</h2>
+    <div class="grid">
+      <div class="tile"><strong>GoldHEN</strong><span class="hint">Chargeur GoldHEN — fichier payload à ajouter.</span></div>
+      <div class="tile"><strong>Payloads</strong><span class="hint">Espace prévu pour tes payloads compatibles.</span></div>
+      <div class="tile"><strong>Firmware</strong><span class="hint">Sélection et informations de version.</span></div>
+      <div class="tile"><strong>Tools</strong><span class="hint">Outils et raccourcis du host.</span></div>
+    </div>
+    <button class="secondary" id="about">À propos du host</button>
+    <p id="aboutText" class="hint" hidden>Interface locale NYNOU007. Les fichiers d’exploit et payloads ne sont pas inclus dans cette archive : ajoute uniquement des fichiers obtenus depuis leurs sources officielles et vérifie leur compatibilité.</p>
+  </section>
+</main>
+<footer>NYNOU007 • Constantine • Gold & Black Edition<br><span class="small">Interface communautaire non affiliée à Sony.</span></footer>
 <script>
-let selectedFirmware = null;
-
-function detectFirmware() {
-  const ua = navigator.userAgent;
-  const match = ua.match(/PlayStation 4[ /]([\d.]+)/i);
-  const status = document.getElementById("fw-status");
-
-  if (match && ["14.02", "14.04"].includes(match[1])) {
-    selectedFirmware = match[1];
-    status.textContent = "Firmware détecté : PS4 " + match[1];
-  } else {
-    status.textContent =
-      "Détection automatique indisponible. Choisis ton firmware manuellement.";
-  }
-}
-
-function selectFirmware(version) {
-  selectedFirmware = version;
-  document.getElementById("fw-status").textContent =
-    "Firmware sélectionné : PS4 " + version;
-}
-
-function showSection(section) {
-  const content = document.getElementById("content");
-
-  const sections = {
-    goldhen: [
-      "GOLDHEN",
-      "Espace réservé à la configuration GoldHEN compatible."
-    ],
-    payloads: [
-      "PAYLOADS",
-      "Les payloads compatibles seront ajoutés après vérification."
-    ],
-    firmware: [
-      "FIRMWARE",
-      "Firmware sélectionné : " +
-      (selectedFirmware || "Aucun firmware sélectionné.")
-    ],
-    tools: [
-      "TOOLS",
-      "Espace réservé aux outils du host NYNOU007."
-    ]
-  };
-
-  const item = sections[section];
-  content.innerHTML =
-    "<h2>" + item[0] + "</h2><p class='status'>" +
-    item[1] + "</p>";
-}
-
-detectFirmware();
+const fw=document.getElementById('firmware'), status=document.getElementById('status');
+document.getElementById('launch').addEventListener('click',()=>{
+  status.textContent='Firmware sélectionné : '+fw.value+'. Les modules de lancement ne sont pas installés dans cette version du pack.';
+});
+document.getElementById('about').addEventListener('click',()=>{
+  const p=document.getElementById('aboutText');p.hidden=!p.hidden;
+});
 </script>
-
-</body>
-</html>
+</body></html>
