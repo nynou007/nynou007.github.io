@@ -4,156 +4,204 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080808">
 <title>NYNOU007 PS4 HOST</title>
 
 <style>
-*{box-sizing:border-box}
-body{
- margin:0;
- background:#08090b;
- color:#f2f2f2;
- font-family:Arial,sans-serif;
- text-align:center;
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #080808;
+  color: #eee;
+  font-family: Arial, sans-serif;
+  text-align: center;
 }
-header{
- padding:15px;
- background:#0d0e10;
- border-bottom:1px solid #292929;
+
+header { padding: 18px 12px; }
+
+.banner {
+  display: block;
+  width: 100%;
+  max-height: 230px;
+  object-fit: cover;
 }
-.banner{
- width:100%;
- max-width:900px;
- display:block;
- margin:auto;
- border-radius:10px;
+
+h1 {
+  color: #d6ad55;
+  letter-spacing: 3px;
+  margin-bottom: 5px;
 }
-.logo{
- font-size:38px;
- font-weight:900;
- letter-spacing:4px;
- color:#d5b56b;
- margin-top:15px;
+
+.subtitle {
+  color: #aaa;
+  font-size: 13px;
+  letter-spacing: 2px;
 }
-h1{font-size:22px;letter-spacing:2px}
-p{color:#aaa}
-.tag{
- color:#b9a477;
- font-size:12px;
- letter-spacing:2px;
+
+.info {
+  color: #c9a653;
+  font-size: 13px;
+  margin: 12px;
 }
-.location{
- color:#d5b56b;
- font-size:13px;
- letter-spacing:2px;
+
+.panel {
+  background: #151515;
+  border: 1px solid #292929;
+  border-radius: 12px;
+  padding: 18px;
+  margin: 14px auto;
+  width: 92%;
+  max-width: 620px;
 }
-main{padding:25px 15px}
-h2{color:#d5b56b}
-.menu{
- display:grid;
- grid-template-columns:1fr 1fr;
- gap:13px;
- max-width:600px;
- margin:25px auto;
+
+h2 {
+  color: #d6ad55;
+  font-size: 19px;
 }
-.item{
- background:#15171b;
- border:1px solid #292b30;
- border-radius:12px;
- padding:24px 8px;
- color:#eee;
- text-decoration:none;
- font-weight:bold;
+
+button {
+  background: #202020;
+  color: #e3bd69;
+  border: 1px solid #80652f;
+  border-radius: 8px;
+  padding: 13px 17px;
+  margin: 5px;
+  font-weight: bold;
+  cursor: pointer;
 }
-.item small{
- display:block;
- margin-top:10px;
- color:#aaa;
- font-weight:normal;
+
+button:active { background: #3b3020; }
+
+.menu {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
 }
-.panel{
- max-width:600px;
- margin:20px auto;
- padding:18px;
- background:#121417;
- border:1px solid #292b30;
- border-radius:12px;
+
+.menu button { width: 100%; }
+
+.status {
+  color: #eee;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
 }
-footer{
- margin-top:35px;
- padding:25px;
- background:#101114;
- color:#aaa;
- font-size:13px;
- border-top:1px solid #292b30;
+
+.small {
+  color: #888;
+  font-size: 12px;
 }
-footer strong{color:#d5b56b}
+
+footer {
+  color: #777;
+  padding: 25px 10px;
+  font-size: 12px;
+}
 </style>
 </head>
 
 <body>
 
 <header>
+  <img class="banner"
+       src="banner-nynou007.png"
+       alt="NYNOU007 CR7 PS4 HOST"
+       onerror="this.style.display='none'">
 
-<img class="banner"
-src="banner-nynou007.png"
-alt="NYNOU007 CR7 PS4 HOST">
-
-<div class="logo">NYNOU007</div>
-<h1>PLAYSTATION 4 HOST</h1>
-<p class="tag">YOUR CONSOLE • YOUR HOST</p>
-
-<p><strong>@DreamGames25</strong></p>
-<p class="location">CONSTANTINE • SAINT-JEAN</p>
-
+  <h1>NYNOU007</h1>
+  <div class="subtitle">PLAYSTATION 4 HOST</div>
+  <p class="info">YOUR CONSOLE • YOUR HOST</p>
+  <p class="info">@DreamGames25 • CONSTANTINE • SAINT-JEAN</p>
 </header>
 
-<main>
+<section class="panel">
+  <h2>FIRMWARE DETECTOR</h2>
+  <p id="fw-status" class="status">
+    Vérification du firmware...
+  </p>
+  <button onclick="detectFirmware()">DETECT FIRMWARE</button>
 
-<h2>WELCOME TO NYNOU007</h2>
-<p>Personal PS4 Host</p>
-
-<div class="menu">
-<a class="item" href="#goldhen">⚡ GOLDHEN
-<small>GoldHEN information</small></a>
-
-<a class="item" href="#payloads">🎮 PAYLOADS
-<small>Payload library</small></a>
-
-<a class="item" href="#firmware">💻 FIRMWARE
-<small>Compatibility guide</small></a>
-
-<a class="item" href="#tools">🛠️ TOOLS
-<small>Useful resources</small></a>
-</div>
-
-<section class="panel" id="goldhen">
-<h2>GOLDHEN</h2>
-<p>PS4 GoldHEN information and resources.</p>
+  <p class="small">Sélection manuelle si nécessaire :</p>
+  <button onclick="selectFirmware('14.02')">PS4 14.02</button>
+  <button onclick="selectFirmware('14.04')">PS4 14.04</button>
 </section>
 
-<section class="panel" id="payloads">
-<h2>PAYLOADS</h2>
-<p>Your payload library.</p>
+<section class="panel">
+  <h2>NYNOU007 MENU</h2>
+  <div class="menu">
+    <button onclick="showSection('goldhen')">GOLDHEN</button>
+    <button onclick="showSection('payloads')">PAYLOADS</button>
+    <button onclick="showSection('firmware')">FIRMWARE</button>
+    <button onclick="showSection('tools')">TOOLS</button>
+  </div>
 </section>
 
-<section class="panel" id="firmware">
-<h2>FIRMWARE</h2>
-<p>PS4 firmware compatibility information.</p>
+<section class="panel" id="content">
+  <h2>WELCOME TO NYNOU007 HOST</h2>
+  <p class="status">
+    Choisis une rubrique pour afficher ses informations.
+  </p>
 </section>
-
-<section class="panel" id="tools">
-<h2>TOOLS</h2>
-<p>Useful PS4 resources.</p>
-</section>
-
-</main>
 
 <footer>
-<strong>NYNOU007 HOST</strong><br><br>
-BY NYNOU007 • @DreamGames25<br>
-CONSTANTINE • SAINT-JEAN<br><br>
-PREMIUM GAMING PROJECT
+  NYNOU007 HOST • MADE WITH PASSION<br>
+  CONSTANTINE — ALGERIA
 </footer>
+
+<script>
+let selectedFirmware = null;
+
+function detectFirmware() {
+  const ua = navigator.userAgent;
+  const match = ua.match(/PlayStation 4[ /]([\d.]+)/i);
+  const status = document.getElementById("fw-status");
+
+  if (match && ["14.02", "14.04"].includes(match[1])) {
+    selectedFirmware = match[1];
+    status.textContent = "Firmware détecté : PS4 " + match[1];
+  } else {
+    status.textContent =
+      "Détection automatique indisponible. Choisis ton firmware manuellement.";
+  }
+}
+
+function selectFirmware(version) {
+  selectedFirmware = version;
+  document.getElementById("fw-status").textContent =
+    "Firmware sélectionné : PS4 " + version;
+}
+
+function showSection(section) {
+  const content = document.getElementById("content");
+
+  const sections = {
+    goldhen: [
+      "GOLDHEN",
+      "Espace réservé à la configuration GoldHEN compatible."
+    ],
+    payloads: [
+      "PAYLOADS",
+      "Les payloads compatibles seront ajoutés après vérification."
+    ],
+    firmware: [
+      "FIRMWARE",
+      "Firmware sélectionné : " +
+      (selectedFirmware || "Aucun firmware sélectionné.")
+    ],
+    tools: [
+      "TOOLS",
+      "Espace réservé aux outils du host NYNOU007."
+    ]
+  };
+
+  const item = sections[section];
+  content.innerHTML =
+    "<h2>" + item[0] + "</h2><p class='status'>" +
+    item[1] + "</p>";
+}
+
+detectFirmware();
+</script>
 
 </body>
 </html>
